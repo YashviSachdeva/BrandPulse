@@ -12,6 +12,14 @@
 
 Handles English, Hindi and Hinglish reviews.
 
+![Overview: Pulse scores and sentiment trend](screenshots/overview.png)
+
+![Top complaints and praises with real review quotes](screenshots/themes.png)
+
+![Why did sentiment drop?](screenshots/why-drop.png)
+
+![Aspect-level sentiment comparison](screenshots/aspects.png)
+
 ## Quick start
 
 ```bash
@@ -66,7 +74,7 @@ Google Play ──► scraper.py ──► analyzer.py (Groq) ──► metrics.
 
 ## API usage & limits
 
-Roughly 1 call per 40 reviews + 1 themes call per app + 1 call per "Explain" click. Comparing two apps at 300 reviews each ≈ 18 calls the first time, 0 when cached. Groq's free-tier limits change, so check your current limits on the **Limits** page in the Groq console. If you hit them, lower "Reviews per app" or switch models in the sidebar (any Groq chat model that supports JSON mode works).
+Roughly 1 call per 40 reviews + 1 themes call per app + 1 call per "Explain" click. Comparing two apps at 300 reviews each ≈ 18 calls the first time, 0 when cached. Groq's free-tier limits change, so check your current limits on the **Limits** page in the Groq console. If you hit them, lower "Reviews per app" or switch models in the sidebar (any Groq chat model that supports JSON mode works). Defaults are `openai/gpt-oss-20b` (labelling) and `openai/gpt-oss-120b` (summaries). Groq retires models from time to time; if you see a `NotFoundError` / `model_not_found`, pick a current model from console.groq.com/docs/models and paste its ID in the sidebar.
 
 ## Ideas for v2
 
