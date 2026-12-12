@@ -1,0 +1,5 @@
+streamlit>=1.50
+google-play-scraper>=1.2.7
+groq>=0.30
+plotly>=5.20
+pandas>=2.0
